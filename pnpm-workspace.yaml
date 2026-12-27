@@ -1,0 +1,6 @@
+allowBuilds:
+  esbuild: true
+
+# Protects against freshly compromised releases (7 days)
+minimumReleaseAge: 10080
+trustPolicy: no-downgrade
